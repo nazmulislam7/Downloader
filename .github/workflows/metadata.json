@@ -1,0 +1,8 @@
+{
+  "name": "Universal StreamX - AI Video Downloader",
+  "description": "A high-end, AI-powered video downloader dashboard that analyzes URLs and simulates extraction of high-quality media content using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
